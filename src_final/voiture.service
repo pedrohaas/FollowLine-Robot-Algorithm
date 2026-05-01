@@ -1,0 +1,13 @@
+[Unit]
+Description=Voiture RC Autonomous Stack
+After=multi-user.target
+
+[Service]
+Type=simple
+User=pi
+ExecStart=/home/pi/voiture_start.sh
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
